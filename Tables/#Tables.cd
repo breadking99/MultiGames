@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="MultiGames.Tables.Coordinate">
+    <Position X="5.5" Y="8" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAAAAAAAAAgAAAAAAAAAAAAIAgAAAAAAAAADQ=</HashCode>
+      <FileName>Tables\Coordinate.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MultiGames.Tables.Size">
+    <Position X="3.25" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABACAAAACBAgEAIAAAAAAAAAAQAAAgAAAAAAAAAA=</HashCode>
+      <FileName>Tables\Size.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MultiGames.Tables.Table&lt;Type&gt;">
+    <Position X="3" Y="12" Width="2.25" />
+    <AssociationLine Name="_size" Type="MultiGames.Tables.Size" FixedFromPoint="true">
+      <Path>
+        <Point X="3.688" Y="12" />
+        <Point X="3.688" Y="11.031" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="Coordinates" Type="MultiGames.Tables.Coordinate" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="5.25" Y="13.482" />
+        <Point X="6.812" Y="13.482" />
+        <Point X="6.812" Y="10.579" />
+      </Path>
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="-1.06" Y="0.104" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <AssociationLine Name="_indexToCoordinate" Type="MultiGames.Tables.Coordinate" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="5.25" Y="12.938" />
+        <Point X="6.25" Y="12.938" />
+        <Point X="6.25" Y="10.579" />
+      </Path>
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="0.003" Y="0.141" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <AssociationLine Name="Size" Type="MultiGames.Tables.Size" FixedFromPoint="true">
+      <Path>
+        <Point X="4.188" Y="12" />
+        <Point X="4.188" Y="11.031" />
+      </Path>
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="-0.603" Y="0.092" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAQgAABAAAgAAUGAAAAAcAIIAAAAAAAAAAAAIAAAA=</HashCode>
+      <FileName>Tables\Table.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="_size" />
+      <Property Name="Size" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Field Name="_indexToCoordinate" />
+      <Property Name="Coordinates" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="MultiGames.Tables.TableDraw">
+    <Position X="0.5" Y="12" Width="1.5" />
+    <AssociationLine Name="_size" Type="MultiGames.Tables.Size" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="0.875" Y="12" />
+        <Point X="0.875" Y="8.838" />
+        <Point X="3.25" Y="8.838" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="_horizontals" Type="MultiGames.Tables.Size" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="1.25" Y="12" />
+        <Point X="1.25" Y="9.34" />
+        <Point X="3.25" Y="9.34" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="_verticals" Type="MultiGames.Tables.Size" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="1.625" Y="12" />
+        <Point X="1.625" Y="9.843" />
+        <Point X="3.25" Y="9.843" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>EAAAAAAABCCAAAAEAAQAAAAAABCAAAAAAAAAAAMAAAQ=</HashCode>
+      <FileName>Tables\TableDraw.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="_size" />
+      <Field Name="_horizontals" />
+      <Field Name="_verticals" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="MultiGames.Tables.CoordinateManager">
+    <Position X="9" Y="8" Width="2" />
+    <TypeIdentifier>
+      <HashCode>IQABAAAAAAAAAACAAAAAAAAAAIAAAAIAAAAQAAAAAAA=</HashCode>
+      <FileName>Tables\CoordinateManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MultiGames.Tables.Naturals">
+    <Position X="3.25" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAAAAABAAgAAAAAAAAAAAAAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Tables\Naturals.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MultiGames.Tables.Numbers">
+    <Position X="6" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABAAECAAAIAIAAAAAAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Tables\Numbers.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="MultiGames.Tables.Direction">
+    <Position X="9" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAQAAAAAAAAAAAAAAAAAAAAABAAAAAAAAEAAAAADA=</HashCode>
+      <FileName>Tables\Direction.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MultiGames.Tables.MultiIndex">
+    <Position X="6" Y="4.25" Width="1.5" />
+    <AssociationLine Name="_start" Type="MultiGames.Tables.Naturals" FixedFromPoint="true">
+      <Path>
+        <Point X="6" Y="4.713" />
+        <Point X="4.75" Y="4.713" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="_end" Type="MultiGames.Tables.Naturals" FixedFromPoint="true">
+      <Path>
+        <Point X="6" Y="5.523" />
+        <Point X="4.75" Y="5.523" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="_index" Type="MultiGames.Tables.Naturals" FixedFromPoint="true">
+      <Path>
+        <Point X="6" Y="5.118" />
+        <Point X="4.75" Y="5.118" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="Current" Type="MultiGames.Tables.Coordinate" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="7.5" Y="5.125" />
+        <Point X="7.875" Y="5.125" />
+        <Point X="7.875" Y="8.473" />
+        <Point X="7.5" Y="8.473" />
+      </Path>
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="0.165" Y="-0.274" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAKAgAAAIACgAAAAAAAAAAAAAAAAAAQCAAA=</HashCode>
+      <FileName>Tables\MultiIndex.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="_start" />
+      <Field Name="_end" />
+      <Field Name="_index" />
+      <Property Name="Current" />
+    </ShowAsAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
