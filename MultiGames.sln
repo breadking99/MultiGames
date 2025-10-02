@@ -1,9 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36105.17 d17.14
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11012.119 d18.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiGames", "MultiGames.csproj", "{FA030AE1-5E59-4E52-AD50-B2EBE6C58CAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "..\Domain\Domain.csproj", "{C53E50EF-CC2A-482C-9ED4-5093D1362F06}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Logic", "..\Logic\Logic.csproj", "{EDABCC2A-D801-4299-BD02-332E5F0758A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Logic.Executions", "..\Logic.Executions\Logic.Executions.csproj", "{C114BD2E-2627-470A-9938-88BC5EB2D257}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +21,18 @@ Global
 		{FA030AE1-5E59-4E52-AD50-B2EBE6C58CAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FA030AE1-5E59-4E52-AD50-B2EBE6C58CAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FA030AE1-5E59-4E52-AD50-B2EBE6C58CAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C53E50EF-CC2A-482C-9ED4-5093D1362F06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C53E50EF-CC2A-482C-9ED4-5093D1362F06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C53E50EF-CC2A-482C-9ED4-5093D1362F06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C53E50EF-CC2A-482C-9ED4-5093D1362F06}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EDABCC2A-D801-4299-BD02-332E5F0758A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDABCC2A-D801-4299-BD02-332E5F0758A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDABCC2A-D801-4299-BD02-332E5F0758A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDABCC2A-D801-4299-BD02-332E5F0758A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C114BD2E-2627-470A-9938-88BC5EB2D257}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C114BD2E-2627-470A-9938-88BC5EB2D257}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C114BD2E-2627-470A-9938-88BC5EB2D257}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C114BD2E-2627-470A-9938-88BC5EB2D257}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
